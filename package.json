@@ -1,0 +1,27 @@
+{
+  "name": "marketlens",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "latest",
+    "lucide-react": "latest",
+    "next": "^15",
+    "postcss": "latest",
+    "react": "^19",
+    "react-dom": "^19",
+    "recharts": "latest",
+    "tailwindcss": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "typescript": "^5.9.3",
+    "vitest": "latest"
+  }
+}
